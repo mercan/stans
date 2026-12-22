@@ -4,7 +4,7 @@ import io, html
 
 OWNER = "Meloryn Labs"
 MAIL = "info@meloryn.app"
-DATE = {"en": "18 December 2026", "tr": "18 Aralık 2026"}
+DATE = {"en": "22 December 2026", "tr": "22 Aralık 2026"}
 
 CSS = """
 :root{color-scheme:light dark;--bg:#f1f1ec;--fg:#0e0f11;--muted:#565c63;--line:#d2d2ca;--card:#fff;--accent:#3a4e00}
@@ -60,7 +60,7 @@ page("en", 1, "Privacy Policy", u"""
 <h2>The short version</h2>
 <ul>
 <li>You use Stans without creating a profile: no name, email or phone number is asked for.</li>
-<li>Your photos are used only to make the picture or video you asked for.</li>
+<li>Your photos are used only to make the picture or video you asked for, and to check that they follow our content rules.</li>
 <li>Location and camera details inside a photo are removed on your phone before it is uploaded.</li>
 <li>You can delete any work, or your whole account with everything in it, from inside the app.</li>
 <li>We do not sell your data.</li>
@@ -71,6 +71,8 @@ page("en", 1, "Privacy Policy", u"""
 <tr><th>Data</th><th>Why</th></tr>
 <tr><td>Photos you add (your car, a part, a second car) and the pictures and videos made from them</td><td>To make and show your results and keep them in your garage</td></tr>
 <tr><td>Your choices for each result (which wheels, colour, scene and so on) and, for a custom request, the text you typed</td><td>To make the result and show what was asked for</td></tr>
+<tr><td>Results of our automatic content checks. If a request is blocked: the reason, the time and, for a custom request, the text you typed</td><td>To keep harmful content out and to act on repeated violations</td></tr>
+<tr><td>Reports you send: the reason, your note and which result it is about</td><td>To review what you reported</td></tr>
 <tr><td>An anonymous account ID created by our server</td><td>To keep your garage, credits and purchases together</td></tr>
 <tr><td>Credit balance and purchase records (product, time, status)</td><td>To give you what you bought and to handle refunds</td></tr>
 <tr><td>Push notification token, platform and app language</td><td>To tell you when a result is ready, if you allow notifications</td></tr>
@@ -80,11 +82,14 @@ page("en", 1, "Privacy Policy", u"""
 </table>
 <p>Our usage events never contain your photos or the text of a custom request, only its length.</p>
 
+<h2 id="content-checks">Automatic content checks</h2>
+<p>The text you type, the photos you add and the finished pictures are checked automatically for sexual, violent, hateful and other harmful content. For a clip we check the picture it starts from. The check also looks for faces and estimates their age, only to turn away photos that are about a person rather than a vehicle and to protect children. We do not use this to find out who someone is. A photo or request that does not pass is not used to make a picture.</p>
+
 <h2>Who helps us process it</h2>
 <p>We share data with these service providers only as far as they need it to do their job for us:</p>
 <table>
 <tr><th>Provider</th><th>What it receives</th><th>Purpose</th></tr>
-<tr><td>kie.ai (AI model provider)</td><td>The photos and instructions for a generation</td><td>Making the picture or video</td></tr>
+<tr><td>kie.ai (AI model provider)</td><td>The photos and instructions for a generation, and the finished picture</td><td>Making the picture or video, and checking photos, text and results for harmful content</td></tr>
 <tr><td>Apple</td><td>Purchase and subscription data</td><td>Payments through the App Store</td></tr>
 <tr><td>RevenueCat</td><td>Anonymous account ID and purchase data</td><td>Keeping subscriptions and credit packs in sync</td></tr>
 <tr><td>PostHog (hosted in the EU)</td><td>Anonymous account ID and usage events</td><td>Product analytics</td></tr>
@@ -96,7 +101,8 @@ page("en", 1, "Privacy Policy", u"""
 <ul>
 <li>Photos and results stay until you delete the work or your account.</li>
 <li>Deleting a work removes its files from our servers.</li>
-<li>Deleting your account removes your photos, results, garage, push token and account record. Purchase records we must keep for tax or accounting reasons are kept only as long as the law requires.</li>
+<li>Records of blocked requests, with their text, are deleted after 30 days. Reports you send are kept until you delete your account.</li>
+<li>Deleting your account removes your photos, results, garage, reports, records of blocked requests, push token and account record. Purchase records we must keep for tax or accounting reasons are kept only as long as the law requires.</li>
 </ul>
 
 <h2>Your choices</h2>
@@ -133,6 +139,12 @@ page("en", 2, "Terms of Use", u"""
 
 <h2>Acceptable use</h2>
 <p>Do not use Stans to make unlawful, hateful, sexual or misleading content, to imitate real brands or number plates in order to deceive, or to interfere with the service. We may refuse a request or close an account that breaks these rules.</p>
+<ul>
+<li>Do not use photos of people to make or change pictures of them. Stans is for vehicles and their parts.</li>
+<li>Text, photos and results are checked automatically. What breaks these rules is blocked and not charged.</li>
+<li>If your requests are blocked repeatedly, making pictures is paused for your account. If you think this is a mistake, write to us.</li>
+<li>You can report any result with the Report button under it. We review reports and may remove a result or suspend an account.</li>
+</ul>
 
 <h2>Credits, subscriptions and purchases</h2>
 <ul>
@@ -191,7 +203,7 @@ page("tr", 1, "Gizlilik Politikası", u"""
 <h2>Kısaca</h2>
 <ul>
 <li>Stans'ı profil oluşturmadan kullanırsın: ad, e-posta ya da telefon numarası istenmez.</li>
-<li>Fotoğrafların yalnızca istediğin görseli ya da videoyu üretmek için kullanılır.</li>
+<li>Fotoğrafların yalnızca istediğin görseli ya da videoyu üretmek ve içerik kurallarımıza uyduğunu denetlemek için kullanılır.</li>
 <li>Fotoğrafın içindeki konum ve kamera bilgileri yüklenmeden önce telefonunda silinir.</li>
 <li>Her çalışmayı ya da hesabını içindeki her şeyle birlikte uygulamadan silebilirsin.</li>
 <li>Verilerini satmayız.</li>
@@ -202,6 +214,8 @@ page("tr", 1, "Gizlilik Politikası", u"""
 <tr><th>Veri</th><th>Neden</th></tr>
 <tr><td>Eklediğin fotoğraflar (aracın, bir parça, ikinci araç) ve bunlardan üretilen görsel ve videolar</td><td>Sonuçlarını üretmek, göstermek ve garajında saklamak için</td></tr>
 <tr><td>Her sonuç için seçimlerin (jant, renk, sahne vb.) ve özel istekte yazdığın metin</td><td>Sonucu üretmek ve ne istendiğini göstermek için</td></tr>
+<tr><td>Otomatik içerik denetiminin sonuçları. Bir istek engellenirse: nedeni, zamanı ve özel istekte yazdığın metin</td><td>Zararlı içeriği engellemek ve tekrarlanan ihlallere karşı işlem yapmak için</td></tr>
+<tr><td>Gönderdiğin bildirimler: neden, notun ve hangi sonuçla ilgili olduğu</td><td>Bildirdiğin konuyu incelemek için</td></tr>
 <tr><td>Sunucumuzun oluşturduğu anonim hesap kimliği</td><td>Garajını, kredilerini ve satın almalarını bir arada tutmak için</td></tr>
 <tr><td>Kredi bakiyesi ve satın alma kayıtları (ürün, zaman, durum)</td><td>Satın aldığını vermek ve iadeleri işlemek için</td></tr>
 <tr><td>Bildirim belirteci, platform ve uygulama dili</td><td>Bildirimlere izin verdiysen sonuç hazır olduğunda haber vermek için</td></tr>
@@ -211,11 +225,14 @@ page("tr", 1, "Gizlilik Politikası", u"""
 </table>
 <p>Kullanım olaylarımız fotoğraflarını ya da özel isteğinin metnini içermez; yalnızca metnin uzunluğunu içerir.</p>
 
+<h2 id="icerik-denetimi">Otomatik içerik denetimi</h2>
+<p>Yazdığın metin, eklediğin fotoğraflar ve hazırlanan görseller cinsel, şiddet içeren, nefret içeren ve diğer zararlı içeriklere karşı otomatik olarak denetlenir. Videolarda, videonun başladığı görsel denetlenir. Denetim yüz olup olmadığına da bakar ve yaşını tahmin eder; bunu yalnızca araç yerine insanı konu alan fotoğrafları geri çevirmek ve çocukları korumak için yaparız. Bir kişinin kim olduğunu bulmak için kullanmayız. Denetimden geçmeyen fotoğraf ya da istekten görsel üretilmez.</p>
+
 <h2>Veriyi işlememize yardım edenler</h2>
 <p>Verileri şu hizmet sağlayıcılarla, yalnızca bizim için işlerini yapmalarına yetecek kadar paylaşırız:</p>
 <table>
 <tr><th>Sağlayıcı</th><th>Ne alır</th><th>Amaç</th></tr>
-<tr><td>kie.ai (yapay zekâ modeli sağlayıcısı)</td><td>Bir üretimin fotoğrafları ve yönergeleri</td><td>Görseli ya da videoyu üretmek</td></tr>
+<tr><td>kie.ai (yapay zeka modeli sağlayıcısı)</td><td>Bir üretimin fotoğrafları ve yönergeleri ile hazırlanan görsel</td><td>Görseli ya da videoyu üretmek; fotoğraf, metin ve sonuçları zararlı içeriğe karşı denetlemek</td></tr>
 <tr><td>Apple</td><td>Satın alma ve abonelik verisi</td><td>App Store üzerinden ödeme</td></tr>
 <tr><td>RevenueCat</td><td>Anonim hesap kimliği ve satın alma verisi</td><td>Abonelik ve kredi paketlerini eşitlemek</td></tr>
 <tr><td>PostHog (AB'de barındırılır)</td><td>Anonim hesap kimliği ve kullanım olayları</td><td>Ürün analitiği</td></tr>
@@ -227,7 +244,8 @@ page("tr", 1, "Gizlilik Politikası", u"""
 <ul>
 <li>Fotoğraflar ve sonuçlar, çalışmayı ya da hesabını silene kadar saklanır.</li>
 <li>Bir çalışmayı silmek, dosyalarını sunucularımızdan da siler.</li>
-<li>Hesabını silmek fotoğraflarını, sonuçlarını, garajını, bildirim belirtecini ve hesap kaydını siler. Vergi ya da muhasebe nedeniyle tutmak zorunda olduğumuz satın alma kayıtları yalnızca yasanın gerektirdiği süre kadar saklanır.</li>
+<li>Engellenen isteklerin kayıtları, metinleriyle birlikte 30 gün sonra silinir. Gönderdiğin bildirimler hesabını silene kadar saklanır.</li>
+<li>Hesabını silmek fotoğraflarını, sonuçlarını, garajını, bize gönderdiğin bildirimleri, engellenen isteklerin kayıtlarını, bildirim belirtecini ve hesap kaydını siler. Vergi ya da muhasebe nedeniyle tutmak zorunda olduğumuz satın alma kayıtları yalnızca yasanın gerektirdiği süre kadar saklanır.</li>
 </ul>
 
 <h2>Seçeneklerin</h2>
@@ -235,7 +253,7 @@ page("tr", 1, "Gizlilik Politikası", u"""
 <li><b>Bir çalışmayı silmek:</b> garajında aç ve sil.</li>
 <li><b>Hesabını silmek:</b> Ayarlar → Hesabı sil. Bu işlem geri alınamaz.</li>
 <li><b>Bildirim ve izleme:</b> telefonunun Ayarlar bölümünden istediğin zaman değiştirebilirsin.</li>
-<li><b>Erişim, düzeltme, itiraz:</b> %(mail)s adresine yaz. Yaşadığın yere göre (örneğin KVKK ya da GDPR kapsamında) veri koruma kurumuna şikâyet dahil başka hakların da olabilir.</li>
+<li><b>Erişim, düzeltme, itiraz:</b> %(mail)s adresine yaz. Yaşadığın yere göre (örneğin KVKK ya da GDPR kapsamında) veri koruma kurumuna şikayet dahil başka hakların da olabilir.</li>
 </ul>
 
 <h2>Çocuklar</h2>
@@ -253,17 +271,23 @@ page("tr", 2, "Kullanım Koşulları", u"""
 <p>Stans'ı kullanarak bu koşulları kabul etmiş olursun. Kabul etmiyorsan lütfen uygulamayı kullanma. Stans'ı %(owner)s işletir.</p>
 
 <h2>Stans ne yapar</h2>
-<p>Stans, bir aracın modifiyeyle nasıl görünebileceğini yapay zekâ ile gösterir ve aracı sahnelere görsel ve kısa video olarak yerleştirir. Sonuçlar bir görünümün önizlemesidir. Parça uyumu konusunda tavsiye değildir; bir modifiyenin aracın için güvenli, yasal ya da mümkün olduğunu söylemez.</p>
+<p>Stans, bir aracın modifiyeyle nasıl görünebileceğini yapay zeka ile gösterir ve aracı sahnelere görsel ve kısa video olarak yerleştirir. Sonuçlar bir görünümün önizlemesidir. Parça uyumu konusunda tavsiye değildir; bir modifiyenin aracın için güvenli, yasal ya da mümkün olduğunu söylemez.</p>
 
 <h2>Fotoğrafların ve sonuçların</h2>
 <ul>
 <li>Kullanma hakkın olan fotoğrafları kullan.</li>
 <li>Fotoğraflarındaki hakların sende kalır. Bize yalnızca sonuçlarını üretmek ve saklamak için işleme izni verirsin.</li>
-<li>Sonuçlarını kişisel ve ticari amaçla kullanabilirsin. Yapay zekâ çıktısı başka görsellere benzeyebilir; nasıl kullandığından sen sorumlusun.</li>
+<li>Sonuçlarını kişisel ve ticari amaçla kullanabilirsin. Yapay zeka çıktısı başka görsellere benzeyebilir; nasıl kullandığından sen sorumlusun.</li>
 </ul>
 
 <h2>Kabul edilebilir kullanım</h2>
 <p>Stans'ı yasa dışı, nefret içeren, cinsel ya da yanıltıcı içerik üretmek, aldatma amacıyla gerçek markaları ya da plakaları taklit etmek ya da hizmete müdahale etmek için kullanma. Bu kuralları çiğneyen bir isteği reddedebilir ya da hesabı kapatabiliriz.</p>
+<ul>
+<li>İnsan fotoğraflarını, o kişilerin görsellerini üretmek ya da değiştirmek için kullanma. Stans araçlar ve parçaları içindir.</li>
+<li>Metin, fotoğraf ve sonuçlar otomatik olarak denetlenir. Kurallara aykırı olan engellenir ve ücret alınmaz.</li>
+<li>İsteklerin tekrar tekrar engellenirse hesabında görsel üretimi durdurulur. Bir yanlışlık olduğunu düşünüyorsan bize yaz.</li>
+<li>Her sonucun altındaki Bildir düğmesiyle o sonucu bildirebilirsin. Bildirimleri inceleriz; sonucu kaldırabilir ya da hesabı askıya alabiliriz.</li>
+</ul>
 
 <h2>Kredi, abonelik ve satın alma</h2>
 <ul>
